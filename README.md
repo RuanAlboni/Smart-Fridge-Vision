@@ -1,4 +1,4 @@
-# Smart Fridge Vision — painel multialimento
+# Smart Fridge Vision
 
 Aplicacao local em Streamlit que localiza alimentos usando **YOLO11n** e compara **ResNet-18** e **visao computacional classica** para avaliar sinais visuais de deterioracao em **maca, banana e laranja**. Para **cenoura** e **brocolis**, apenas detecta; o estado nao e avaliado.
 
