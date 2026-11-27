@@ -4,6 +4,10 @@ Aplicacao local em Streamlit que localiza alimentos usando **YOLO11n** e compara
 
 > **Limite importante:** fresco/deteriorado e uma previsao visual; a ferramenta NAO certifica seguranca alimentar.
 
+>OBS: Modelos treinados inclusos no repositório da solução
+
+>Base de dados usada para treinamento: https://www.kaggle.com/datasets/sriramr/fruits-fresh-and-rotten-for-classification/data
+
 ## Organizacao
 
 ```text
